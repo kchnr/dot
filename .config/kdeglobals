@@ -133,7 +133,7 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [General]
-ColorSchemeHash=35c73fb379a4940e5f22982a33078640b27cf788
+ColorSchemeHash=9980f09638f2f885144ced7c6086ae56addf7c8c
 TerminalApplication=kitty
 TerminalService=kitty.desktop
 UseSystemBell=true
@@ -147,7 +147,7 @@ frameContrast=0.2
 [KFileDialog Settings]
 Allow Expansion=false
 Automatically select filename extension=true
-Breadcrumb Navigation=true
+Breadcrumb Navigation=false
 Decoration position=2
 Show Full Path=false
 Show Inline Previews=true

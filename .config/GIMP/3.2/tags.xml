@@ -1234,127 +1234,127 @@
   <resource identifier="external:${gimp_data_dir}/gradients/Yellow_Orange.ggr//Yellow Orange" checksum="c7f332150f1c1d8cb8100add34b0ef55">
   </resource>
 
-  <resource identifier="internal:gimp-palette-color-history//Color History" checksum="e7f6a1ca5cfb21e791b38dbe1e2e410b">
+  <resource identifier="internal:gimp-palette-color-history//Color History" checksum="42bc7373a58746dd4cbef20a318a9a2a">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Bears.gpl//Bears" checksum="6e1a8c6c90bd9c7cb1131a00b198f608">
+  <resource identifier="external:${gimp_data_dir}/palettes/Bears.gpl//Bears" checksum="5e9264a6af2382453d6207f94e158af8">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Bgold.gpl//Bgold" checksum="c33343385efd440a5eb68d3039cd2293">
+  <resource identifier="external:${gimp_data_dir}/palettes/Bgold.gpl//Bgold" checksum="bfc778476e4a45540fe629dd57169d09">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Blues.gpl//Blues" checksum="a34a5e955aae6b7a6dff6c47c76d444c">
+  <resource identifier="external:${gimp_data_dir}/palettes/Blues.gpl//Blues" checksum="2237b41cfca206ec3d11150c94da9fee">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Borders.gpl//Borders" checksum="58b4e70552dca47cb9dfe2457250aa60">
+  <resource identifier="external:${gimp_data_dir}/palettes/Borders.gpl//Borders" checksum="46f813629c65d7cb00b27d95ba6417f3">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Browns_And_Yellows.gpl//Browns And Yellows" checksum="29daf7473481731a3e7c4cd1ba91f4bc">
+  <resource identifier="external:${gimp_data_dir}/palettes/Browns_And_Yellows.gpl//Browns And Yellows" checksum="004f80f3052f1ef7a9bdbe79be764211">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Caramel.gpl//Caramel" checksum="b89070f0d69e056ff71bf9e9e705b963">
+  <resource identifier="external:${gimp_data_dir}/palettes/Caramel.gpl//Caramel" checksum="287b32308c821105d778f293b4ccdebd">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Cascade.gpl//Cascade" checksum="4cc73fd680011278d34ff08e96f3e44c">
+  <resource identifier="external:${gimp_data_dir}/palettes/Cascade.gpl//Cascade" checksum="5634c5287a28476c675e481bbdcd1277">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/China.gpl//China" checksum="5637ac47f29cfba46ed529cc120644ea">
+  <resource identifier="external:${gimp_data_dir}/palettes/China.gpl//China" checksum="3860353cf4a0ca3430c2dfae0bc83e13">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Coldfire.gpl//Coldfire" checksum="c70e1d89ea3fdfe6f5f5e5b8e16b18d3">
+  <resource identifier="external:${gimp_data_dir}/palettes/Coldfire.gpl//Coldfire" checksum="70ca74d5f6e43dfa55fd1b2edf76a3e1">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Cool_Colors.gpl//Cool Colors" checksum="3cd737f2d22d263d579f7d270759c60c">
+  <resource identifier="external:${gimp_data_dir}/palettes/Cool_Colors.gpl//Cool Colors" checksum="690f758297de189cf97961d7c40615de">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Cranes.gpl//Cranes" checksum="5a644be9568438380facf063c706027d">
+  <resource identifier="external:${gimp_data_dir}/palettes/Cranes.gpl//Cranes" checksum="96aab6fe321509ee59e94ada0df9fdc2">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Dark_pastels.gpl//Dark pastels" checksum="27c1a6be93a8194cfeeb2cced012b713">
+  <resource identifier="external:${gimp_data_dir}/palettes/Dark_pastels.gpl//Dark pastels" checksum="54df1c37ea97d6ce6589260f942fa83a">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Default.gpl//Default" checksum="d313315344202292e32780d0f5b75c60">
+  <resource identifier="external:${gimp_data_dir}/palettes/Default.gpl//Default" checksum="828143f06ebb7f74035282ff27115011">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Ega.gpl//Ega" checksum="4bf3889f091f5a85aeb46cdd52c98b0a">
+  <resource identifier="external:${gimp_data_dir}/palettes/Ega.gpl//Ega" checksum="b8814b712c3914e81d0f9226d205c536">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Firecode.gpl//Firecode" checksum="f87a57814d02d009fdf18bbd6c7556b1">
+  <resource identifier="external:${gimp_data_dir}/palettes/Firecode.gpl//Firecode" checksum="3ca11115042381325de4ee73a0e02713">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Gold.gpl//Gold" checksum="1b02b1a42c599359a5eb33f066f15516">
+  <resource identifier="external:${gimp_data_dir}/palettes/Gold.gpl//Gold" checksum="dd01613e6bb649e720415c46f92a6ab6">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/GrayViolet.gpl//GrayViolet" checksum="1f488c41f4b04b854bd03de708811318">
+  <resource identifier="external:${gimp_data_dir}/palettes/GrayViolet.gpl//GrayViolet" checksum="f130b1c0fae661323fdfb21e40015770">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Grayblue.gpl//Grayblue" checksum="2bace31f2907e082ee40254c37c8a524">
+  <resource identifier="external:${gimp_data_dir}/palettes/Grayblue.gpl//Grayblue" checksum="4986e4099c5679fdaa4f10dbefd866d2">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Grays.gpl//Grays" checksum="c97a9a1404321dd6394d4420b83bb246">
+  <resource identifier="external:${gimp_data_dir}/palettes/Grays.gpl//Grays" checksum="bec7176b5da33ef0daad9f48a0f547aa">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Greens.gpl//Greens" checksum="c56ec747845d8d3e520a32eb1fa35ba8">
+  <resource identifier="external:${gimp_data_dir}/palettes/Greens.gpl//Greens" checksum="df972f31f1e96e3bc66214b9ad505536">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Hilite.gpl//Hilite" checksum="5ddcc12902bb7b7cf9c9d0b191b9d37c">
+  <resource identifier="external:${gimp_data_dir}/palettes/Hilite.gpl//Hilite" checksum="81b2881e629bce2361cf0123d9c90967">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Khaki.gpl//Khaki" checksum="8c17532d5d44dc9bb40ae3c0fb973287">
+  <resource identifier="external:${gimp_data_dir}/palettes/Khaki.gpl//Khaki" checksum="7060b891b2704bf0677a7c22d595bd26">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Lights.gpl//Lights" checksum="5f176b9aa7fd56607c23f361e37bacef">
+  <resource identifier="external:${gimp_data_dir}/palettes/Lights.gpl//Lights" checksum="89988279f1ca4fbc48bf5e196a8a6a78">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Muted.gpl//Muted" checksum="4f5164afe6695904e5d4a4036536e33e">
+  <resource identifier="external:${gimp_data_dir}/palettes/Muted.gpl//Muted" checksum="67a467f6789f8d350c3f4ed4d28efd4c">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Named_Colors.gpl//Named Colors" checksum="8a0b33ddcdd59cc4b6f89d2a01ddc463">
+  <resource identifier="external:${gimp_data_dir}/palettes/Named_Colors.gpl//Named Colors" checksum="05ada2e4f80f003ed5bc54779ef52cf4">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/News3.gpl//News3" checksum="f383b2749c5bc043cb36b0fea2b0d6cf">
+  <resource identifier="external:${gimp_data_dir}/palettes/News3.gpl//News3" checksum="ded67861317f01bd96875fd85592c979">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Op2.gpl//Op2" checksum="c6ba91fbf578f0170d2fc6756d610473">
+  <resource identifier="external:${gimp_data_dir}/palettes/Op2.gpl//Op2" checksum="e1577a6ec26479aaf91721e1d3b5f731">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Paintjet.gpl//Paintjet" checksum="d8eefa5b13831c06c2dd2883fc687308">
+  <resource identifier="external:${gimp_data_dir}/palettes/Paintjet.gpl//Paintjet" checksum="99ce8e558c466d1dc65d97dcf6525e34">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Pastels.gpl//Pastels" checksum="061c9a63b589d107f08914f135bef459">
+  <resource identifier="external:${gimp_data_dir}/palettes/Pastels.gpl//Pastels" checksum="01f111163b4fa75a3ae740a0fbef3052">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Plasma.gpl//Plasma" checksum="c07bad7c5054cce1e951e7ec34018c17">
+  <resource identifier="external:${gimp_data_dir}/palettes/Plasma.gpl//Plasma" checksum="3575b6e5c17f747165f0843c052bb524">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Reds.gpl//Reds" checksum="f03095c5961a9824abba4fce7b31bf14">
+  <resource identifier="external:${gimp_data_dir}/palettes/Reds.gpl//Reds" checksum="4a4df593e132f131ca02a22ea2e8fae3">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Reds_And_Purples.gpl//Reds And Purples" checksum="50f09074354b613cfec223cfa879b8a9">
+  <resource identifier="external:${gimp_data_dir}/palettes/Reds_And_Purples.gpl//Reds And Purples" checksum="85c7619af6cfbe2d466ca24704eea2a6">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Royal.gpl//Royal" checksum="b5c370d0d86e7495857e7851c2c53ce2">
+  <resource identifier="external:${gimp_data_dir}/palettes/Royal.gpl//Royal" checksum="e5a371462c3652ef4861bf4b3d98a116">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Tango.gpl//Tango Icon Theme" checksum="7b6b01aa02d853ba673dc0c0ff169ca0">
+  <resource identifier="external:${gimp_data_dir}/palettes/Tango.gpl//Tango Icon Theme" checksum="435fe75c00aa3b20e16f6df95b6636e6">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Topographic.gpl//Topographic" checksum="579cc7d3d11dba74286894ac9747b44a">
+  <resource identifier="external:${gimp_data_dir}/palettes/Topographic.gpl//Topographic" checksum="8293fcc29a00e33824cb5d809f805f45">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Visibone.gpl//Visibone" checksum="54e870fb2c495c5bfb2055cd5005ed3c">
+  <resource identifier="external:${gimp_data_dir}/palettes/Visibone.gpl//Visibone" checksum="8c61a64808b946f061cf40db93b7be35">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Visibone_2.gpl//Visibone 2" checksum="15a1f9a56eeb6245d5632e525213ae74">
+  <resource identifier="external:${gimp_data_dir}/palettes/Visibone_2.gpl//Visibone 2" checksum="352fe3498fd1661d580c22a9711b5d1a">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Volcano.gpl//Volcano" checksum="d94512dfc7db859519771f9fde05d853">
+  <resource identifier="external:${gimp_data_dir}/palettes/Volcano.gpl//Volcano" checksum="64f45ca92b131010a91a6ff0e1cf70bd">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Warm_Colors.gpl//Warm Colors" checksum="7166b46ed4b9980acfb851b14ede3285">
+  <resource identifier="external:${gimp_data_dir}/palettes/Warm_Colors.gpl//Warm Colors" checksum="bc6947db183d3929eb769e44c932bd8a">
   </resource>
 
-  <resource identifier="external:${gimp_data_dir}/palettes/Web.gpl//Web" checksum="c81087e52a5372aea00e1659ebc7504b">
+  <resource identifier="external:${gimp_data_dir}/palettes/Web.gpl//Web" checksum="8641027f2cb979a6d20f5be1e355f433">
   </resource>
 
   <resource identifier="internal:gimp-font-standard-alias: Monospace//Monospace" checksum="(null)">

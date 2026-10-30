@@ -6,6 +6,7 @@
 (gradient "Skyline")
 (palette "Standard")
 (brush-size 52)
+(brush-aspect-ratio 12)
 (brush-hardness 0.5)
 (gradient-blend-color-space cie-lab)
 

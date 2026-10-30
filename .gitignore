@@ -463,3 +463,6 @@ Zotero/
 .config/kwinrulesrc
 .config/powerdevilrc
 .nv/
+.config/GIMP/
+.config/retroarch/
+.config/PCSX2

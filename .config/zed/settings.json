@@ -47,6 +47,18 @@
   },
   "agent_servers": {},
   "agent": {
+    "sandbox_permissions": {
+      "allow_unsandboxed": true,
+      "network_hosts": [
+        "pypi.org",
+        "*.pypi.org",
+        "astral.sh",
+        "*.pythonhosted.org",
+        "*.astral.sh",
+        "*.python.org",
+        "*.rust-lang.org"
+      ]
+    },
     "favorite_models": [
       {
         "provider": "opencode",
@@ -67,7 +79,7 @@
       {
         "provider": "deepseek",
         "model": "deepseek-v4-flash",
-        "enable_thinking": true,
+        "enable_thinking": false,
         "effort": "high"
       },
       {
@@ -96,10 +108,10 @@
     "default_profile": "write",
     "always_allow_tool_actions": true,
     "default_model": {
-      "effort": "max",
-      "enable_thinking": true,
+      "effort": "high",
+      "enable_thinking": false,
       "provider": "deepseek",
-      "model": "deepseek-v4-pro"
+      "model": "deepseek-flash"
     }
   },
   "icon_theme": "Catppuccin Latte",
